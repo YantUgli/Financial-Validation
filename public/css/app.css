@@ -1,0 +1,200 @@
+/* Font dan body */
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F4F6FA;
+    color: #2E2E2E;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #0A2FCC, #0D47FF);
+    color: #ffffff;
+    padding: 15px 0;
+    border-bottom: 3px solid #E10600; /* aksen merah logo */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+header nav ul{
+    list-style: none;
+    display: flex;
+    gap: 2em;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover{
+    color: #FFB3B0; /* merah soft */
+}
+
+/* Main Content */
+main{
+    padding: 2em;
+    background-color: #ffffff;
+    min-height: 80vh;
+    box-shadow: 0 0 12px rgba(0,0,0,0.08);
+    border-radius: 10px;
+    margin: 2em auto;
+    max-width: 1200px;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(90deg, #0A1E66, #0A2FCC);
+    color: #E6E9F2;
+    padding: 40px 0 30px;
+    border-top: 3px solid #E10600;
+    font-size: 14px;
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+footer a {
+    color: #FF8A80;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #FFD6D4;
+}
+
+footer .footer-links a:not(:last-child)::after {
+    content: "•";
+    margin: 0 8px;
+    color: #E10600;
+}
+
+/* Tombol */
+.btn.btnPrimary {
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #0D47FF, #1E6BFF);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s, transform 0.2s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #1E6BFF, #3F82FF);
+    transform: translateY(-2px);
+}
+
+.btn.btnEdit {
+    background-color: #f0ad4e !important; /* oranye */
+    color: #fff !important;
+    border: 1px solid #f0ad4e;
+}
+
+.btn.btnEdit:hover {
+    background-color: #ec971f !important;
+    border-color: #ec971f !important;
+}
+
+.btn.btnDelete {
+    background-color: #d9534f !important; /* merah */
+    color: #fff !important;
+    border: 1px solid #d9534f;
+}
+
+.btn.btnDelete:hover {
+    background-color: #c9302c !important;
+    border-color: #c9302c !important;
+}
+
+/* Card */
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    padding: 1.5em;
+    margin: 1em 0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* Link */
+a {
+    color: #0D47FF;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #E10600;
+}
+
+/* Navbar Bootstrap */
+.navbar .nav-link {
+    position: relative;
+    font-weight: 500;
+    padding-bottom: 6px;
+    color: #ffffff;
+}
+
+.navbar .nav-link.nav-hover::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color: #E10600;
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-link.nav-hover:hover::after,
+.navbar .nav-link.active::after {
+    width: 100%;
+}
+
+.navbar .nav-link.active {
+    font-weight: 600;
+    color: #FFD6D4;
+}
+
+.navbar .nav-link {
+    color: #ffffff;
+}
+
+.navbar .nav-link:hover {
+    color: #FFD6D4;
+}
+
+.navbar .nav-link.active {
+    color: #FFD6D4;
+    font-weight: 600;
+}
+
+.navbar .nav-link.nav-hover::after {
+    background-color: #E10600;
+}
+
+.dropdown-menu {
+    border-radius: 10px;
+}
+
+.dropdown-item:hover {
+    background-color: #F4F6FA;
+}
